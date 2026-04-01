@@ -1,0 +1,108 @@
+/* ============================================
+   FOOTER STYLES
+   ============================================ */
+
+.site-footer {
+  background-color: #bee476;
+  padding: 50px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Left Column - Content */
+.footer-left h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  margin-top: 0;
+  font-family: new-science, sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.footer-left p {
+  margin: 6px 0;
+  font-size: 14px;
+  font-family: helvetica-lt-pro, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.footer-section {
+  margin-top: 20px;
+}
+
+/* Footer Links */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+
+.footer-link {
+  margin: 4px 0;
+}
+
+.footer-link a {
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+  font-family: helvetica-lt-pro, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.footer-link.contact-button a {
+  font-family: new-science, sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Right Column - Logo */
+.footer-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.footer-logo-wrapper {
+  text-align: right;
+}
+
+.footer-logo {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  font-family: new-science, sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1.2;
+}
+
+.footer-logo > div {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  align-items: flex-start;
+}
+
+.footer-logo svg {
+  fill: #000;
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+}
