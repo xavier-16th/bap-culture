@@ -1,0 +1,1439 @@
+/* ============================================
+   PAGES STYLES (About, Blog, Contact, etc.)
+   ============================================ */
+
+/* ============================================
+   ABOUT PAGE
+   ============================================ */
+
+.about-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 40px;
+}
+
+.about-page .hero h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.hero-content {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-image {
+  width: 420px;
+  height: 360px;
+  background: #e9e9e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.services {
+  margin-top: 40px;
+}
+
+.services h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 800px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .hero-content {
+    align-items: flex-start;
+  }
+  .hero-main-title {
+    font-size: 36px;
+    margin-bottom: 28px;
+  }
+}
+
+/* Card Styling */
+.card-link,
+.card-link:hover,
+.card-link:visited,
+.card-link:active {
+  text-decoration: none !important;
+  outline: none !important;
+  color: inherit !important;
+}
+
+.card-link * {
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+
+.card-title {
+  color: #000 !important;
+  text-decoration: none !important;
+}
+
+.card-excerpt {
+  color: #444 !important;
+  text-decoration: none !important;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+}
+
+.card {
+  display: flex;
+  gap: 20px;
+  background: #fafafa;
+  padding: 20px;
+  align-items: flex-start;
+}
+
+.card-img {
+  width: 180px;
+  height: 120px;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-img img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card-body {
+  flex: 1;
+}
+
+.cta {
+  text-align: center;
+  margin-top: 24px;
+}
+
+/* Feature List Section */
+.feature-list {
+  margin-top: 30px;
+  padding: 10px 0 0;
+}
+
+.feature-list .feature-items {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.feature-item {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.feature-media {
+  width: 160px;
+  height: 120px;
+  background: #e6e6e6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.feature-media img {
+  max-width: 100%;
+  height: auto;
+}
+
+.feature-body h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.feature-body p {
+  margin: 0;
+  color: #555;
+}
+
+.feature-cta .btn-primary {
+  min-width: 160px;
+}
+
+@media (max-width: 800px) {
+  .feature-item {
+    flex-direction: row;
+  }
+  .feature-media {
+    width: 120px;
+    height: 100px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .feature-items {
+    gap: 48px;
+  }
+}
+
+/* ============================================
+   STRUCTURE GÉNÉRALE - PAGE CONTACT
+   ============================================ */
+
+.page-contact {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0 40px;
+}
+
+/* Grille principale : 2 colonnes égales */
+.contact-grid-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: start;
+}
+
+/* ============================================
+   COLONNE GAUCHE (RDV & INFOS)
+   ============================================ */
+
+.contact-column-left {
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Section Prendre RDV --- */
+.section-rdv-infos {
+  margin-bottom: 60px; /* Espace avant "Me contacter" */
+}
+
+.rdv-mini-title {
+  font-size: 42px; /* Harmonisé avec le titre de droite */
+  font-weight: 700;
+  margin: 0 0 15px 0;
+  font-family: new-science, sans-serif;
+  color: #000;
+}
+
+.rdv-mini-text {
+  font-size: 16px;
+  color: #000;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  max-width: 400px;
+  font-family: helvetica-lt-pro, sans-serif;
+}
+
+/* Bouton Vert avec Bordure Noire */
+.btn-rdv-green {
+  background: #bee476;
+  color: #000;
+  padding: 12px 32px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  border: 1px solid #000000;
+  font-family: new-science, sans-serif;
+}
+
+/* --- Section Me Contacter --- */
+.section-me-contacter {
+  margin-top: 20px;
+}
+
+.contact-main-title {
+  font-size: 42px; /* Harmonisé */
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  font-family: new-science, sans-serif;
+}
+
+.contact-subtitle-acf {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 25px;
+  font-family: helvetica-lt-pro, sans-serif;
+}
+
+/* Liste des coordonnées (HTML avec <img>) */
+.contact-info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.contact-icon {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Reset Style des Liens (Noir et sans soulignement) */
+.contact-item a {
+  text-decoration: none !important;
+  color: #000 !important;
+  font-size: 18px;
+  font-family: helvetica-lt-pro, sans-serif;
+}
+
+/* ============================================
+   COLONNE DROITE (FORMULAIRE)
+   ============================================ */
+
+.contact-column-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.form-title {
+  font-size: 42px; /* Taille agrandie */
+  font-weight: 700;
+  margin: 0 0 10px 0; /* Espace blanc réduit avec le form */
+  font-family: new-science, sans-serif;
+  color: #000;
+}
+
+.form-container {
+  width: 100%;
+}
+
+/* Supprime les marges automatiques de WP sur le premier paragraphe du form */
+.form-container p:first-of-type {
+  margin-top: 0;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+/* Tablets et Mobile (800px and below) */
+@media (max-width: 800px) {
+  .page-contact {
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  /* Grid devient une colonne */
+  .contact-grid-wrapper {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  /* Titres réduits */
+  .rdv-mini-title,
+  .contact-main-title,
+  .form-title {
+    font-size: 32px;
+  }
+
+  /* Textes réduits */
+  .rdv-mini-text,
+  .contact-subtitle-acf,
+  .contact-item a {
+    font-size: 15px;
+  }
+
+  /* Boutons réduits */
+  .btn-rdv-green {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+
+  .header-actions .btn-primary {
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* Icons réduits */
+  .contact-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* Espaces réduits */
+  .section-rdv-infos {
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  .rdv-mini-title {
+    text-align: center;
+  }
+
+  .rdv-mini-text {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .btn-rdv-green {
+    display: inline-block;
+  }
+
+  .contact-info-list {
+    gap: 16px;
+  }
+
+  .contact-item {
+    gap: 12px;
+  }
+
+  .section-me-contacter {
+    text-align: center;
+  }
+
+  .contact-main-title {
+    text-align: center;
+  }
+
+  .contact-subtitle-acf {
+    text-align: center;
+  }
+
+  .contact-info-list {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .contact-item {
+    justify-content: center;
+  }
+}
+
+/* Mobile (650px and below) */
+@media (max-width: 650px) {
+  .page-contact {
+    margin: 30px auto;
+    padding: 0 15px;
+  }
+
+  .contact-grid-wrapper {
+    gap: 40px;
+  }
+
+  /* Titres réduits davantage */
+  .rdv-mini-title,
+  .contact-main-title,
+  .form-title {
+    font-size: 26px;
+    margin-bottom: 12px;
+  }
+
+  /* Textes réduits */
+  .rdv-mini-text {
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+
+  .contact-subtitle-acf {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+
+  .contact-item a {
+    font-size: 14px;
+  }
+
+  /* Boutons réduits */
+  .btn-rdv-green {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+
+  /* Icons réduits */
+  .contact-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* Espaces minimisés */
+  .section-rdv-infos {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+
+  .rdv-mini-title {
+    text-align: center;
+  }
+
+  .rdv-mini-text {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .btn-rdv-green {
+    display: inline-block;
+  }
+
+  .contact-info-list {
+    gap: 14px;
+  }
+
+  .contact-item {
+    gap: 10px;
+  }
+
+  .section-me-contacter {
+    text-align: center;
+  }
+
+  .contact-main-title {
+    text-align: center;
+  }
+
+  .contact-subtitle-acf {
+    text-align: center;
+  }
+
+  .contact-info-list {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .contact-item {
+    justify-content: center;
+  }
+}
+
+/* Calendly inline widget sizing (prendre-rdv page) */
+.rdv-calendar-wrapper {
+  max-width: 1600px; /* very wide for maximum horizontal space */
+  margin: 5px auto 5px auto; /* minimal vertical spacing */
+  width: 100%;
+  height: 750px; /* tall enough to show all content without scroll */
+  overflow: hidden;
+}
+
+/* Rectangular wrapper (wider than tall) so calendar fits nicely without scrollbars */
+.rdv-calendar-square {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden !important;
+}
+
+.rdv-calendar-square .calendly-inline-widget,
+.rdv-calendar-square iframe {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  outline: none !important;
+}
+
+@media (max-width: 1000px) {
+  .rdv-calendar-wrapper {
+    max-width: 100%;
+    height: 670px;
+  }
+  .rdv-calendar-square {
+    width: 100%;
+    height: 100%;
+    overflow: hidden !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .rdv-calendar-wrapper {
+    max-width: 100%;
+    height: 600px;
+  }
+  .rdv-calendar-square {
+    width: 100%;
+    height: 100%;
+    overflow: hidden !important;
+  }
+
+  /* Ensure the injected Calendly iframe fills the square box and hides its own scrollbars */
+  .rdv-calendar-square .calendly-inline-widget iframe {
+    width: 100% !important;
+    height: 100% !important;
+    border: 0 !important;
+    overflow: hidden !important;
+  }
+}
+
+/* ============================================
+   BLOG PAGE
+   ============================================ */
+
+.blog-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+}
+
+.blog-search {
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.post-card {
+  background: #fafafa;
+  padding: 12px;
+  border: 1px solid #e6e6e6;
+}
+
+.post-thumb {
+  background: #ddd;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.post-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.post-card h3 {
+  margin: 12px 0 8px;
+}
+
+.post-card .excerpt {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #777;
+  margin-top: 12px;
+}
+
+.blog-pagination {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.blog-pagination .page-numbers {
+  background: #f0f0f0;
+  padding: 8px 10px;
+  margin: 0 4px;
+}
+
+@media (max-width: 800px) {
+  .posts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   ARTICLES GRID (Blog Listing)
+   ============================================ */
+
+.blog-container {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.blog-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.search-bar-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  min-height: 60px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 1050px;
+  border: 2px solid #000;
+  border-radius: 12px;
+  padding: 8px 12px;
+  background: #fff;
+  gap: 10px;
+  box-sizing: border-box;
+  height: 44px;
+}
+
+.search-separator {
+  width: 1px;
+  height: 43px;
+  background-color: #000000;
+  margin: 0 5px;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  padding: 8px 0;
+  height: 24px;
+  resize: none;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.search-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+  order: -1;
+}
+
+.search-btn:hover {
+  opacity: 0.7;
+}
+
+.search-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.clear-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 5px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: #999;
+  transition: color 0.2s ease;
+}
+
+.clear-btn:hover {
+  color: #333;
+}
+
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+  max-width: 1050px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.load-more-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.load-more-btn {
+  background: #bee476;
+  color: #000;
+  border: 2px solid #000;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: new-science, sans-serif;
+}
+
+.load-more-btn:hover {
+  background: #a8c462;
+  transform: translateY(-2px);
+}
+
+.load-more-btn:active {
+  transform: translateY(0);
+}
+
+.article-card {
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  transition: transform 0.2s ease;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.article-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-image {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: flex-end;
+  padding: 20px 15px;
+}
+
+.card-image-title {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-top: 1px solid #000;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.card-body {
+  padding: 20px;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.card-title {
+  margin: 0 0 10px 0;
+  font-size: 1.5rem;
+  text-transform: capitalize;
+}
+
+.card-excerpt {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .articles-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   SINGLE POST PAGE
+   ============================================ */
+
+.single-post-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.back-nav {
+  margin-bottom: 30px;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #000;
+  font-size: 1.2rem;
+  font-weight: 500;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.post-card-wrapper {
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 0;
+  background: #fff;
+  overflow: hidden;
+}
+
+.post-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 20px 20px 0 20px;
+}
+
+.post-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.post-title {
+  font-size: 2rem;
+  margin: 0;
+  flex: 1;
+}
+
+.meta-date {
+  font-size: 0.85rem;
+  color: #666;
+  white-space: nowrap;
+}
+
+.post-meta {
+  font-size: 0.9rem;
+  color: #666;
+  display: flex;
+  gap: 20px;
+}
+
+.post-banner {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background-color: #d3d3d3;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 0;
+}
+
+.post-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.post-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.post-excerpt {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.6;
+  padding: 15px;
+  border-radius: 4px;
+}
+
+.post-banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: flex-end;
+  padding: 40px 30px;
+}
+
+.post-title-overlay {
+  font-size: 2.5rem;
+  color: #fff;
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.post-main-content {
+  line-height: 1.8;
+  color: #333;
+  font-size: 1rem;
+}
+
+.post-main-content h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.post-main-content p {
+  margin-bottom: 15px;
+}
+
+.post-footer {
+  margin-top: 30px;
+  padding: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.share-box {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-start;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  background: #f0f0f0;
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  border: 1px solid #ddd;
+}
+
+.social-btn:hover {
+  background: #bee476;
+  border-color: #bee476;
+}
+
+.social-btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.social-btn-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.social-btn-icon:hover img {
+  opacity: 0.8;
+}
+
+.share-links {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.post-content-acf {
+  max-width: 750px;
+  margin: 50px auto;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: #1a1a1a;
+}
+
+.post-content-acf h2 {
+  font-size: 1.8rem;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  border-left: 4px solid #000;
+  padding-left: 15px;
+}
+
+.post-content-acf p {
+  margin-bottom: 25px;
+  text-align: justify;
+}
+
+/* ============================================
+   RELATED POSTS SECTION
+   ============================================ */
+
+.related-posts {
+  margin-top: 80px;
+  padding: 30px;
+  border: 1px solid #000;
+}
+
+.related-header h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.related-header p {
+  font-size: 0.9rem;
+  margin-bottom: 30px;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.related-item {
+  text-align: center;
+}
+
+.related-item a {
+  text-decoration: none;
+  color: #000;
+}
+
+.related-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-width: 180px;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 12px;
+  margin: 0 auto 15px auto;
+  background: #f0f0f0;
+}
+
+.related-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 12px;
+}
+
+.related-item h4 {
+  font-size: 1rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* ============================================
+   RESPONSIVE - SINGLE POST PAGE
+   ============================================ */
+
+/* Tablets (800px and below) */
+@media (max-width: 800px) {
+  .single-post-container {
+    margin: 30px auto;
+    padding: 0 15px;
+  }
+
+  .post-card-wrapper {
+    border-radius: 6px;
+  }
+
+  .post-header {
+    padding: 15px 15px 0 15px;
+    gap: 8px;
+  }
+
+  .post-header-top {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .post-title {
+    font-size: 1.5rem;
+  }
+
+  .meta-date {
+    font-size: 0.8rem;
+  }
+
+  .post-meta {
+    font-size: 0.85rem;
+    gap: 15px;
+  }
+
+  .post-banner {
+    height: 250px;
+  }
+
+  .post-banner-overlay {
+    padding: 30px 20px;
+  }
+
+  .post-title-overlay {
+    font-size: 1.8rem;
+  }
+
+  .post-card-content {
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .post-excerpt {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+
+  .post-main-content {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .post-main-content h2 {
+    margin-top: 20px;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+  }
+
+  .post-main-content p {
+    margin-bottom: 12px;
+  }
+
+  .post-footer {
+    padding: 15px;
+  }
+
+  .share-box {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .social-btn,
+  .social-btn-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 0.8rem;
+  }
+
+  .social-btn-icon img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .post-content-acf {
+    margin: 30px auto;
+    font-size: 1rem;
+  }
+
+  .post-content-acf h2 {
+    font-size: 1.4rem;
+    margin-top: 25px;
+    margin-bottom: 15px;
+  }
+
+  .post-content-acf p {
+    margin-bottom: 18px;
+  }
+
+  .related-posts {
+    margin-top: 50px;
+    padding: 20px;
+  }
+
+  .related-header h3 {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .related-header p {
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .related-image {
+    margin-bottom: 12px;
+    border-radius: 10px;
+    max-width: 150px;
+    height: 150px;
+  }
+
+  .related-image img {
+    border-radius: 10px;
+  }
+
+  .related-item h4 {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile (650px and below) */
+@media (max-width: 650px) {
+  .single-post-container {
+    margin: 20px auto;
+    padding: 0 12px;
+  }
+
+  .back-link {
+    font-size: 1rem;
+    margin-bottom: 15px;
+  }
+
+  .post-header {
+    padding: 12px 12px 0 12px;
+    gap: 6px;
+    margin-bottom: 15px;
+  }
+
+  .post-title {
+    font-size: 1.2rem;
+  }
+
+  .post-banner {
+    height: 200px;
+  }
+
+  .post-banner-overlay {
+    padding: 20px 15px;
+  }
+
+  .post-title-overlay {
+    font-size: 1.4rem;
+  }
+
+  .post-card-content {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .post-excerpt {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+
+  .post-main-content {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .post-main-content h2 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+  }
+
+  .post-main-content p {
+    margin-bottom: 10px;
+  }
+
+  .post-footer {
+    padding: 12px;
+    margin-top: 15px;
+  }
+
+  .social-btn,
+  .social-btn-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 0.75rem;
+  }
+
+  .post-content-acf {
+    margin: 25px auto;
+    font-size: 0.95rem;
+  }
+
+  .post-content-acf h2 {
+    font-size: 1.2rem;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    border-left: 3px solid #000;
+    padding-left: 10px;
+  }
+
+  .post-content-acf p {
+    margin-bottom: 15px;
+    text-align: left;
+  }
+
+  .related-posts {
+    margin-top: 40px;
+    padding: 15px;
+  }
+
+  .related-header h3 {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .related-header p {
+    font-size: 0.8rem;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  .related-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .related-image {
+    margin-bottom: 10px;
+    border-radius: 8px;
+    max-width: 130px;
+    height: 130px;
+  }
+
+  .related-image img {
+    border-radius: 8px;
+  }
+
+  .related-item h4 {
+    font-size: 0.9rem;
+  }
+}

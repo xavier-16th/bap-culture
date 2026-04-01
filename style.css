@@ -1,0 +1,16 @@
+/*
+Theme Name: La Culture Du Mouvement
+Author: Xavier Carrier & Julien Clavier
+Description: Th�me WordPress personnalis� pour La Culture du Mouvement
+Version: 1.0
+*/
+
+/* All styles are organized in separate CSS files:
+   - css/common.css - Reset and common styles
+   - css/typography.css - Font families and text styles
+   - css/header.css - Header navigation styles
+   - css/footer.css - Footer styles
+   - css/pages.css - Page-specific styles (About, Blog, Contact, etc.)
+
+   See functions.php for the enqueue order.
+*/

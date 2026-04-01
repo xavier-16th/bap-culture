@@ -1,0 +1,31 @@
+/* Typography - Typekit Fonts */
+
+/* Typography - Titles (New Science) */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.section-title {
+  font-family: new-science, sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Typography - Body Text (Helvetica Light - 300) */
+.text-light,
+.light {
+  font-family: helvetica-lt-pro, sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Typography - Body Text Normal (Helvetica Regular - 400) */
+body,
+p,
+.text-normal {
+  font-family: helvetica-lt-pro, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
