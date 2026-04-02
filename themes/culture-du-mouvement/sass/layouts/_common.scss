@@ -1,0 +1,122 @@
+/* ============================================
+   COMMON & RESET STYLES
+   ============================================ */
+
+/* Reset margins/padding */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: helvetica-lt-pro, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #ffffff;
+}
+
+/* Accessibility utility for hidden headings */
+.sr-only {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+  border: 0;
+  padding: 0;
+  margin: -1px;
+}
+
+/* Common button styles */
+.btn-primary {
+  background: #3d3d3d;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-primary:hover {
+  opacity: 0.95;
+}
+
+/* ============================================
+   PAGE CONTAINER STYLES (Calendly & General)
+   ============================================ */
+
+.blog-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 40px auto 60px;
+}
+
+.blog-description {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #444;
+  margin-top: 10px;
+}
+
+.rdv-page-container {
+  max-width: 100%;
+  margin: 0;
+  padding: 30px 20px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.rdv-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Le conteneur qui englobe tout le texte */
+.rdv-header {
+    text-align: center;
+    margin: 0 auto auto;
+    /* Augmente cette valeur pour que le texte s'étale plus (ex: 900px ou 1000px) */
+    max-width: 950px; 
+    padding: 0 20px; /* Sécurité pour le mobile */
+}
+
+/* Style spécifique pour ton Lorem Ipsum (la description) */
+.rdv-description {
+    font-size: 1.1rem;      /* Taille du texte légèrement plus grande */
+    color: #666;            /* Gris foncé pour la lisibilité */
+    line-height: 1.8;       /* Augmente l'espace entre les lignes (donne de la hauteur) */
+    margin-top: 20px;       /* Espace avec le sous-titre du dessus */
+    text-align: center;     /* Pour bien centrer le bloc de texte */
+}
+
+/* Optionnel : pour le petit sous-titre de 15 mins */
+.rdv-duration-subtitle {
+    font-weight: 500;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.rdv-calendar-wrapper {
+  width: 100%;
+  max-width: 800px; /* match header text width */
+  height: auto; /* let iframe control height */
+  margin: 20px auto 0 auto;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+@media (max-width: 768px) {
+  .rdv-calendar-wrapper {
+    height: 1000px;
+  }
+  .rdv-title {
+    font-size: 1.8rem;
+  }
+}
+

@@ -1,0 +1,285 @@
+/* ============================================
+   FOOTER STYLES
+   ============================================ */
+
+.site-footer {
+  background-color: #bee476;
+  padding: 50px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Left Column - Content */
+.footer-left h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  margin-top: 0;
+  font-family: new-science, sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.footer-left p {
+  margin: 6px 0;
+  font-size: 18px;
+  font-family: helvetica-lt-pro, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.footer-section {
+  margin-top: 20px;
+}
+
+/* Footer Links */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+
+.footer-link {
+  margin: 4px 0;
+}
+
+.footer-link a {
+  color: #000;
+  text-decoration: none;
+  font-size: 18px;
+  font-family: helvetica-lt-pro, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.footer-link.contact-button a {
+  font-family: new-science, sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Right Column - Logo */
+.footer-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.footer-logo-wrapper {
+  text-align: right;
+}
+
+.footer-logo {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  font-family: new-science, sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1.2;
+}
+
+.footer-logo > div {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  align-items: flex-start;
+}
+
+.footer-logo svg {
+  fill: #000;
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+}
+
+.footer-logo-img {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+/* Small logos block on the left side of the footer */
+/* (Removed footer small logos block) */
+
+/* ============================================
+   DECORATIVE CIRCLES (Before Footer)
+   ============================================ */
+
+.footer-decoration {
+  width: 100%;
+  height: 200px; /* reduce decorative gap under content */
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  margin-top: 0;
+  padding: 0;
+}
+
+.circles-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.circle-1,
+.circle-2 {
+  fill: none;
+  stroke: #ccc;
+  stroke-width: 1.5;
+  stroke-opacity: 0.85;
+}
+
+/* ============================================
+   RESPONSIVE FOOTER
+   ============================================ */
+
+/* Center content at 680px and below */
+@media (max-width: 680px) {
+  .footer-left {
+    text-align: center;
+  }
+
+  .footer-left h3 {
+    text-align: center;
+  }
+
+  .footer-left p {
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .footer-link a {
+    text-align: center;
+  }
+
+  .footer-decoration {
+    height: 100px;
+  }
+}
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+  .site-footer {
+    padding: 40px 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: stretch;
+  }
+
+  .footer-left p {
+    font-size: 16px;
+  }
+
+  .footer-left h3 {
+    font-size: 18px;
+  }
+
+  .footer-link a {
+    font-size: 16px;
+  }
+
+  .footer-right {
+    justify-content: center;
+  }
+
+  .footer-logo-wrapper {
+    text-align: center;
+  }
+
+  .footer-logo {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .footer-logo svg {
+    width: 50px;
+    height: 50px;
+  }
+
+  .footer-logo-img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .footer-decoration {
+    height: 120px;
+  }
+}
+
+/* Mobile (650px and below) */
+@media (max-width: 650px) {
+  .site-footer {
+    padding: 30px 15px;
+  }
+
+  .footer-container {
+    gap: 20px;
+  }
+
+  .footer-left h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .footer-left p {
+    font-size: 14px;
+    margin: 5px 0;
+  }
+
+  .footer-link a {
+    font-size: 14px;
+  }
+
+  .footer-section {
+    margin-top: 15px;
+  }
+
+  .footer-logo {
+    font-size: 14px;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .footer-logo svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .footer-logo-img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .footer-logo > div {
+    text-align: center;
+    align-items: center;
+  }
+
+  .footer-decoration {
+    height: 60px;
+  }
+}
